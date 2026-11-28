@@ -1,2 +1,11 @@
-# cadcraftvideo
-video navodila za cadcraft
+# CADCraft Lesson Materials
+
+These materials accompany the CADCraft lessons. The lesson page brings together the CADCraft app, video tutorials, and classroom slides. [Open the CADCraft lessons](https://ggosnovefuzine.github.io/tehnika8/cadcraft-navodila.html)
+
+## Copyright and permitted use
+
+© 2026 ggosnovefuzine. All rights reserved.
+
+You may view the materials on the official CADCraft lesson page for personal, non-commercial purposes.
+
+Showing the videos or slides in class, screening them publicly, republishing them, distributing copies, adapting them, or using them commercially requires prior written permission from the copyright holder, subject to applicable legal exceptions and the platform’s terms. [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)
