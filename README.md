@@ -1,6 +1,6 @@
 # CADCraft Lesson Materials
 
-These materials accompany the CADCraft lessons. The lesson page brings together the CADCraft app, video tutorials, and classroom slides. [Open the CADCraft lessons](https://ggosnovefuzine.github.io/tehnika8/cadcraft-navodila.html)
+These materials accompany the CADCraft lessons. The lesson page brings together the CADCraft app, video tutorials, and classroom slides. [Open the CADCraft lessons](https://ggosnovefuzine.github.io/cadcraftvideo/)
 
 ## Copyright and permitted use
 
