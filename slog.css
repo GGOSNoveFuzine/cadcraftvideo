@@ -16,8 +16,6 @@ a:focus-visible { outline: 3px solid #a95d23; outline-offset: 4px; border-radius
 .shell, .player-page { width: min(100% - clamp(32px, 8vw, 104px), 1080px); margin: auto; }
 .mast, .foot, .player-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .mast { min-height: 68px; border-bottom: 1px solid var(--line); }
-.brand { text-decoration: none; font: 700 1.35rem/1 Georgia, serif; letter-spacing: -.045em; color: var(--ink); }
-.brand b { display: inline-grid; place-items: center; min-width: 1.25em; padding: 4px; margin-left: 2px; font: 700 .82rem/1 system-ui; transform: rotate(-5deg); border: 1.4px solid #7f9582; border-radius: 3px; }
 .launch, .action, .slides { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 650; font-size: .9rem; text-decoration: none; }
 .launch { background: var(--green); color: #fffdf4; padding: 9px 17px; border-radius: 5px; }
 .launch:hover { background: #203e30; }
@@ -47,10 +45,7 @@ h3 { font-size: clamp(1.12rem, 2vw, 1.45rem); line-height: 1.25; letter-spacing:
 .play i { width: 0; height: 0; border: 5px solid transparent; border-right: 0; border-left: 8px solid var(--green); }
 time { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 500; }
 .slides { padding: 2px 6px; }
-.gallery { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; }
-figure { margin: 0; }
-figure img { display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-radius: 5px; }
-figcaption { margin-top: 8px; font-weight: 650; }
+#navdih p { color: var(--muted); }
 .foot { padding: 18px 0 30px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
 .skip { position:absolute; left:12px; top:-10em; padding:8px; background:var(--paper); }.skip:focus { top:8px; }
 .player-page { width: min(100% - 32px, 1280px); padding-block: 16px; }
@@ -64,6 +59,6 @@ figcaption { margin-top: 8px; font-weight: 650; }
   .actions { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 5px 8px; }
   .lesson-copy p { font-size: .89rem; }
   .action, .slides { font-size: .83rem; }.part { font-size: .77rem; }
-  section { margin: 30px 0; }.gallery { grid-template-columns: repeat(auto-fit,minmax(175px,1fr)); }
+  section { margin: 30px 0; }
 }
 @media (max-width: 390px) { .lesson { grid-template-columns: 72px minmax(0,1fr); }.drawing { flex-basis: 80px; }.actions { grid-column: 1/-1; } }
