@@ -61,15 +61,7 @@ section h2 { font-size: clamp(1.9rem, 3.3vw, 2.7rem); line-height: 1.15; letter-
   background: var(--paper);
 }
 .lesson-part p { color: var(--muted); font-size: .92rem; margin: 8px 0 0; }
-.series-slides {
-  grid-column: 2 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 16px;
-  border-top: 1px solid var(--line);
-  padding-top: 9px;
-}
-.series-slides a { padding-inline: 0; }
+.lesson-part .slides { margin-top: 6px; padding: 4px 0; }
 .thumbnail { display: block; width: 100%; overflow: hidden; border: 1px solid #23362b26; border-radius: 4px; }
 .thumbnail img { display: block; width: 100%; height: auto; }
 .part { color: #69552e; font-size: .83rem; font-weight: 700; }
@@ -101,7 +93,7 @@ time { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-num
 
 @media (max-width: 760px) {
   .lesson-series { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .lesson-series > h3, .series-slides { grid-column: 1 / -1; }
+  .lesson-series > h3 { grid-column: 1 / -1; }
 }
 @media (max-width: 520px) {
   .lesson-series { grid-template-columns: minmax(0, 1fr); gap: 15px; }
