@@ -32,8 +32,44 @@ section { margin: 44px 0; scroll-margin-top: 16px; }
 section h2 { font-size: clamp(1.9rem, 3.3vw, 2.7rem); line-height: 1.15; letter-spacing: -.04em; margin-bottom: 19px; }
 .lessons { border-top: 1px solid var(--line); }
 .lesson { display: grid; grid-template-columns: clamp(100px, 14vw, 145px) minmax(0,1fr) auto; align-items: center; gap: clamp(14px, 2.2vw, 27px); padding: 15px 0; border-bottom: 1px solid var(--line); }
-#domace-naloge .lessons { padding: 0 clamp(12px, 2.7vw, 30px); background: #f1f1e5; border: 1px solid #c7cdb8; border-radius: 9px; }
-#domace-naloge .lesson:last-child { border: 0; }
+.lesson-series {
+  display: grid;
+  grid-template-columns: minmax(88px, .42fr) repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px clamp(14px, 2.1vw, 24px);
+  padding: clamp(14px, 2.4vw, 26px);
+  background: #f1f1e5;
+  border: 1px solid #c7cdb8;
+  border-radius: 9px;
+}
+.lesson-series > h3 { margin: 0; }
+.lesson-part { min-width: 0; }
+.part-link { display: block; color: var(--ink); text-decoration: none; }
+.part-link h4 { margin: 0 0 8px; font-size: 1rem; }
+.part-link .thumbnail { position: relative; }
+.part-link:hover h4 { text-decoration: underline; }
+.part-link:hover .thumbnail { border-color: var(--green); }
+.part-play {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: var(--paper);
+}
+.lesson-part p { color: var(--muted); font-size: .92rem; margin: 8px 0 0; }
+.series-slides {
+  grid-column: 2 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.series-slides a { padding-inline: 0; }
 .thumbnail { display: block; width: 100%; overflow: hidden; border: 1px solid #23362b26; border-radius: 4px; }
 .thumbnail img { display: block; width: 100%; height: auto; }
 .part { color: #69552e; font-size: .83rem; font-weight: 700; }
@@ -62,3 +98,11 @@ time { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-num
   section { margin: 30px 0; }
 }
 @media (max-width: 390px) { .lesson { grid-template-columns: 72px minmax(0,1fr); }.drawing { flex-basis: 80px; }.actions { grid-column: 1/-1; } }
+
+@media (max-width: 760px) {
+  .lesson-series { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lesson-series > h3, .series-slides { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) {
+  .lesson-series { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+}
